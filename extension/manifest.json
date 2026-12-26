@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "رَفّ | Raff - منظم التابات",
+  "short_name": "Raff",
+  "version": "3.0.0",
+  "description": "احفظ تاباتك في جروبات، واقفل البراوزر وانت مطمن. Save your tabs in groups and close the browser worry-free.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5gMZ0Wv7Cfik5SjROEIjTNK3WUzFVCRC2YjwVIywQpUqjkE09ESt1C2D8a+CjJqQmN4mNYWm4/9mHYAL89B6dFV5DeOiqPm8DsSstRNK1f+xuJjVMKIdsz//CrjubrieB+T82h0c4y1itpCzWakS+PI3A/AOev+a43/uMEWCk26s1j1BWYRItcWFClZmvwx4ue8ktm+7A6rxEvhC6Ex/DOPO3SdnpXvz4hzj36qLr7WlYRyhIh8+/SV1pFioP1PWh2IgLQl6sIw0ujFngFdlXt9aZ+KjP5CfbKkMQt0o7a8N7v2F8Ou7ibayR1qmglhsf5TGPXCNexnK8SEwwOB4WQIDAQAB",
+  "minimum_chrome_version": "116",
+  "permissions": ["tabs", "tabGroups", "sessions", "storage", "unlimitedStorage", "favicon", "bookmarks"],
+  "omnibox": { "keyword": "r" },
+  "background": { "service_worker": "bg.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "رَفّ | Raff" },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "commands": {
+    "_execute_action": { "suggested_key": { "default": "Alt+Q" }, "description": "افتح رَفّ | Open Raff" },
+    "quick-save": { "suggested_key": { "default": "Alt+Shift+S" }, "description": "احفظ كل تابات الشباك | Save all tabs in this window" }
+  }
+}
