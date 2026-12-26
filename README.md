@@ -4,7 +4,9 @@
 
 A tab manager for Brave. Save tabs in coloured groups, close the browser without worry, and choose which account each tab opens with.
 
-[اقرأه بالعربي](README.ar.md)
+**[Download](https://github.com/HazemOraby/raff-tabs/archive/refs/heads/main.zip)** · [Install](#install) · [Set up accounts](#set-up-an-account) · [اقرأه بالعربي](README.ar.md)
+
+![Demo: saving open tabs as a group, giving a tab its own account, dragging a tab to another group, tying a site to an account, and switching to Arabic](docs/demo.gif)
 
 | Groups | Accounts | Dark |
 | --- | --- | --- |
@@ -23,7 +25,7 @@ A tab manager for Brave. Save tabs in coloured groups, close the browser without
 
 ## Install
 
-1. Download this repository (**Code → Download ZIP**) and unzip it somewhere permanent.
+1. [Download the ZIP](https://github.com/HazemOraby/raff-tabs/archive/refs/heads/main.zip) and unzip it somewhere permanent. Brave loads Raff from that folder, so don't move or delete it.
 2. Open `brave://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the `extension` folder.
 
@@ -83,6 +85,10 @@ Plain JavaScript with no build step.
 | `account.js` | The account linking page |
 | `lib.js` | Storage and shared helpers |
 | `i18n.js` | Arabic and English |
+
+## Problems and ideas
+
+[Open an issue](https://github.com/HazemOraby/raff-tabs/issues) and include your Brave version, which you can find at `brave://version`.
 
 ## License
 

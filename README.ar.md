@@ -6,7 +6,9 @@
 
 منظم تابات لـ Brave. احفظ تاباتك في جروبات ملوّنة، واقفل البراوزر وانت مطمن، واختار كل تاب يفتح بأنهي أكاونت.
 
-[Read in English](README.md)
+**[تحميل](https://github.com/HazemOraby/raff-tabs/archive/refs/heads/main.zip)** · [التركيب](#التركيب) · [ربط أكاونت](#ربط-أكاونت) · [Read in English](README.md)
+
+![عرض: حفظ التابات في جروب، وأكاونت لكل تاب، ونقل تاب بالسحب، وربط موقع بأكاونت، والتحويل للعربي](docs/demo.gif)
 
 | الجروبات | الأكاونتات |
 | --- | --- |
@@ -25,7 +27,7 @@
 
 ## التركيب
 
-1. نزّل المشروع (**Code ← Download ZIP**) وفك الضغط في مكان ثابت.
+1. [نزّل ملف الـZIP](https://github.com/HazemOraby/raff-tabs/archive/refs/heads/main.zip) وفك الضغط في مكان ثابت. Brave بيشغّل رَفّ من الفولدر ده، فماتنقلوش وماتمسحوش.
 2. افتح `brave://extensions` وشغّل **Developer mode**.
 3. دوس **Load unpacked** واختار فولدر `extension`.
 
@@ -52,6 +54,10 @@
 ## الخصوصية
 
 رَفّ مش بيبعت أي حاجة على النت، ومفيش سيرفر ولا تتبع. مايقدرش يقرا محتوى الصفحات. النسخ التلقائية بتتحفظ كـBookmarks، فلو مشغّل Brave Sync للـBookmarks هتتزامن معاه. تقدر تقفلها من الإعدادات.
+
+## مشكلة أو فكرة؟
+
+[افتح issue](https://github.com/HazemOraby/raff-tabs/issues) واكتب نسخة Brave عندك، هتلاقيها في `brave://version`.
 
 ## الرخصة
 
